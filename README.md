@@ -1,30 +1,95 @@
-# GXYY Wordsmith · 四字造词器
+<div align="center">
 
-An AI skill for generating Chinese four-character expressions with specified Pinyin initials “GXYY” (恭喜娅娅, congratulations to Olivia Rodrigo).
+# GXYY Wordsmith
 
-一种用于生成带有指定拼音首字母“GXYY”（恭喜娅娅）的中文四字表达的 AI Skill。
+**Four Characters. Endless Expressions.**
 
-## Features / 功能
+用四个汉字，概括万千事件。
 
-- Default initials: G X Y Y; custom four-letter sequences supported.
-- Supports text and screenshots in compatible multimodal AI assistants.
-- Checks character count, Pinyin initials and contextual relevance.
-- Supports creative expressions, humor and fandom slang.
+![AI Skill](https://img.shields.io/badge/AI-Skill-24292f?style=flat-square)
+![Language](https://img.shields.io/badge/Language-中文-24292f?style=flat-square)
+[![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-24292f?style=flat-square)](LICENSE)
 
-## Usage / 使用方法
+[**Get the Skill / 获取 Skill**](SKILL.md) · [Download ZIP / 下载项目](https://github.com/Sqwk1326muba/gxyy-wordsmith/archive/refs/heads/main.zip)
 
-Load [SKILL.md](SKILL.md) into an AI assistant that supports skills, or paste its contents as instructions. Submit an event or screenshot and request GXYY expressions.
+</div>
 
-将 SKILL.md 导入支持 Skill 的 AI 工具，或将其内容作为提示词使用。输入事件或截图，并要求 GXYY 组词。
+---
 
-| Input / 输入 | Output / 输出 |
-| --- | --- |
-| BART 官方发布娅娅演唱会乘车指南 | 轨线迎娅 |
-| 官方宣传娅娅演唱会 | 官宣迎娅 |
-| 期末考试前去看演唱会 | 歌先于业 |
+## Overview / 简介
+
+GXYY Wordsmith transforms everyday events, news and screenshots into concise Chinese four-character expressions with specified Pinyin initials.
+
+Inspired by **GXYY — 恭喜娅娅 (Congratulations to Olivia Rodrigo)**, the skill brings together Chinese wordplay, contextual understanding and fandom culture.
+
+将日常事件、新闻与截图浓缩为符合指定拼音首字母的四字表达。灵感源于「恭喜娅娅」，兼顾语义、趣味与中文造词的创造力。
+
+## Core Capabilities / 核心功能
+
+| Capability | Description |
+| :--- | :--- |
+| **Precision Matching · 拼音匹配** | Checks four-character length and Pinyin initials in context. |
+| **Context Awareness · 语境理解** | Preserves the essential meaning of the original event. |
+| **Multimodal Input · 多模态输入** | Accepts text and screenshots through compatible AI assistants. |
+| **Custom Initials · 自定义首字母** | Defaults to GXYY and supports other four-letter sequences. |
+| **Creative Expression · 创意表达** | Supports original phrases, humor and fandom wordplay. |
+
+## In Action / 使用示例
+
+**01 — Transit meets fandom**
+
+> BART 官方发布娅娅演唱会乘车指南。
+
+### 轨线迎娅
+
+`G · X · Y · Y` — 轨道交通助力演唱会出行。
+
+**02 — Music before exams**
+
+> 明天期末考试，今晚还是去看演唱会。
+
+### 歌先于业
+
+`G · X · Y · Y` — 听歌看演唱会优先于学业。
+
+**03 — Official promotion**
+
+> 官方宣传娅娅演唱会。
+
+### 官宣迎娅
+
+`G · X · Y · Y` — 官方为演唱会宣传造势。
+
+## Quick Start / 快速开始
+
+1. Open [SKILL.md](SKILL.md) or [download the project ZIP](https://github.com/Sqwk1326muba/gxyy-wordsmith/archive/refs/heads/main.zip).
+2. Import the skill into a compatible AI assistant, following that platform's installation instructions. Alternatively, paste the contents of SKILL.md as instructions.
+3. Provide an event or screenshot and request a four-character expression.
+
+打开 Skill 文件或下载项目，按照所用 AI 平台的要求导入 Skill；也可以直接复制指令使用。
+
+Example prompt / 示例提示词：
+
+```text
+BART 官方发视频指导粉丝坐地铁去娅娅演唱会，用 GXYY 四个字概括。
+```
+
+No standalone runtime or API key is required by the skill itself. Capabilities depend on the host AI assistant.
 
 ## License / 许可证
 
-Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Attribution is required; commercial use requires separate permission; shared adaptations must use the same or a compatible license.
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-非商业使用须遵守署名及相同方式共享要求。商业使用须另行获得许可。详见 [LICENSE](LICENSE)。
+Attribution is required. Commercial use requires separate permission. Shared adaptations must use the same or a compatible license.
+
+须保留署名，未经额外授权不得商业使用；分享衍生作品须采用相同或兼容的许可证。详见 [LICENSE](LICENSE)。
+
+---
+
+<div align="center">
+
+**GXYY Wordsmith**
+
+Designed by [Sqwk1326muba](https://github.com/Sqwk1326muba)
+
+</div>
