@@ -1,0 +1,48 @@
+name: Publish Skill assets
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-skill.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-skill-assets
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository and tags
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Attach version-specific SKILL.md to published releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --tags
+          workdir="$(mktemp -d)"
+          trap 'rm -rf "$workdir"' EXIT
+          gh api --paginate "repos/$GH_REPO/releases" --jq '.[] | select(.draft == false) | .tag_name' > "$workdir/tags"
+          while IFS= read -r tag; do
+            [[ -n "$tag" ]] || continue
+            if gh release view "$tag" --json assets --jq '.assets[].name' | grep -Fxq 'SKILL.md'; then
+              echo "Already attached: $tag"
+              continue
+            fi
+            git show "refs/tags/$tag:SKILL.md" > "$workdir/SKILL.md"
+            gh release upload "$tag" "$workdir/SKILL.md"
+          done < "$workdir/tags"
