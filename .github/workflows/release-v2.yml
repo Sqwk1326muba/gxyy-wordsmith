@@ -1,0 +1,63 @@
+name: Publish GXYY Wordsmith 2.0
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/release-v2.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-v2
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout verified 2.0 snapshot
+        uses: actions/checkout@v4
+        with:
+          ref: dcb5ffa536917094d256e3ba7290a81f1088728d
+          persist-credentials: false
+      - name: Publish 2.0 with Skill attachment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v2.0.0 >/dev/null 2>&1; then
+            echo "Release already exists; leaving it unchanged."
+            exit 0
+          fi
+          grep -F '## 自定义模式（可选）' SKILL.md
+          cat > "$RUNNER_TEMP/release-notes.md" <<'EOF'
+          ## What's New / 新增功能
+
+          ### Custom Word Formation · 自定义组词
+
+          Users can specify their own four-letter Pinyin initials and provide the original phrase or intended meaning.
+
+          用户可以自行指定四个拼音首字母，并提供对应的原始词语或含义，实现个性化四字组词。
+
+          ## Original Capabilities Retained / 原有功能完整保留
+
+          - Default GXYY word formation / 默认 GXYY 组词
+          - Context-aware generation / 语境理解
+          - Text and screenshot input / 文字与截图输入
+          - Pinyin initial validation / 拼音首字母校验
+          - Creative Chinese wordplay / 中文创意造词
+
+          Custom mode is optional and does not change the original GXYY experience.
+
+          自定义模式为可选功能，原有 GXYY 使用体验保持不变。
+
+          ## License
+
+          CC BY-NC-SA 4.0.
+          EOF
+          gh release create v2.0.0 SKILL.md --target dcb5ffa536917094d256e3ba7290a81f1088728d --title "GXYY Wordsmith 2.0" --notes-file "$RUNNER_TEMP/release-notes.md" --latest
