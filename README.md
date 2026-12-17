@@ -8,7 +8,7 @@
 
 ![AI Skill](https://img.shields.io/badge/AI-Skill-24292f?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-中文-24292f?style=flat-square)
-[![License](https://img.shields.io/badge/License-Personal%20Use%20Only-24292f?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-AGPL--3.0-24292f?style=flat-square)](LICENSE)
 
 [**Get the Skill / 获取 Skill**](SKILL.md) · [Download ZIP / 下载项目](https://github.com/Sqwk1326muba/gxyy-wordsmith/archive/refs/heads/main.zip)
 
@@ -60,7 +60,7 @@ Inspired by **GXYY — 恭喜娅娅 (Congratulations to Olivia Rodrigo)**, the s
 
 `G · X · Y · Y` — 官方为演唱会宣传造势。
 
-## Quick Start (Personal Use) / 个人使用
+## Quick Start / 快速开始
 
 1. Open [SKILL.md](SKILL.md) or [download the project ZIP](https://github.com/Sqwk1326muba/gxyy-wordsmith/archive/refs/heads/main.zip).
 2. Import the skill into a compatible AI assistant, following that platform's installation instructions. Alternatively, paste the contents of SKILL.md as instructions.
@@ -78,9 +78,9 @@ No standalone runtime or API key is required by the skill itself. Capabilities d
 
 ## License / 许可证
 
-The current branch is public and available for private, noncommercial use as-is. Modification, redistribution, and commercial use are not authorized by these terms. See [LICENSE](LICENSE). Permissions under earlier releases remain unchanged.
+Copyright (c) 2026 Sqwk1326muba. The current branch is licensed under the GNU Affero General Public License v3.0 only (AGPL-3.0-only). Use, modification, and redistribution are permitted subject to the license conditions, including applicable source-code and same-license requirements. See [LICENSE](LICENSE). Permissions under earlier releases remain unchanged.
 
-当前分支公开可看，可原样安装供个人非商用使用；不授权改编、转发文件或商用。可以分享仓库链接，也可使用内置的自定义首字母功能。详见 [LICENSE](LICENSE)。旧版已经授予的权限保持不变。
+当前分支采用 GNU AGPL v3.0（仅第 3 版）许可证。可以使用、修改和再分发，但须遵守许可证规定，包括适用的源码公开及相同许可证要求。详见 [LICENSE](LICENSE)。旧版已经授予的权限保持不变。
 
 
 ---
