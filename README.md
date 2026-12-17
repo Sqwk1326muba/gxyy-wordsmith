@@ -8,7 +8,7 @@
 
 ![AI Skill](https://img.shields.io/badge/AI-Skill-24292f?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-中文-24292f?style=flat-square)
-[![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-24292f?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-Personal%20Use%20Only-24292f?style=flat-square)](LICENSE)
 
 [**Get the Skill / 获取 Skill**](SKILL.md) · [Download ZIP / 下载项目](https://github.com/Sqwk1326muba/gxyy-wordsmith/archive/refs/heads/main.zip)
 
@@ -60,7 +60,7 @@ Inspired by **GXYY — 恭喜娅娅 (Congratulations to Olivia Rodrigo)**, the s
 
 `G · X · Y · Y` — 官方为演唱会宣传造势。
 
-## Quick Start / 快速开始
+## Quick Start (Personal Use) / 个人使用
 
 1. Open [SKILL.md](SKILL.md) or [download the project ZIP](https://github.com/Sqwk1326muba/gxyy-wordsmith/archive/refs/heads/main.zip).
 2. Import the skill into a compatible AI assistant, following that platform's installation instructions. Alternatively, paste the contents of SKILL.md as instructions.
@@ -78,11 +78,10 @@ No standalone runtime or API key is required by the skill itself. Capabilities d
 
 ## License / 许可证
 
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The current branch is public and available for private, noncommercial use as-is. Modification, redistribution, and commercial use are not authorized by these terms. See [LICENSE](LICENSE). Permissions under earlier releases remain unchanged.
 
-Attribution is required. Commercial use requires separate permission. Shared adaptations must use the same or a compatible license.
+当前分支公开可看，可原样安装供个人非商用使用；不授权改编、转发文件或商用。可以分享仓库链接，也可使用内置的自定义首字母功能。详见 [LICENSE](LICENSE)。旧版已经授予的权限保持不变。
 
-须保留署名，未经额外授权不得商业使用；分享衍生作品须采用相同或兼容的许可证。详见 [LICENSE](LICENSE)。
 
 ---
 
